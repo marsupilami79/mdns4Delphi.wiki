@@ -8,6 +8,7 @@ Here is just some information for firther development. Nothing interesting reall
 
 
 ## Android
+* [https://andriydruk.com/post/mdnsresponder/](https://andriydruk.com/post/mdnsresponder/) -> let me know that it seems to be possible to have a native mdns library for Android.
 * [https://www.man7.org/linux/man-pages/man2/select.2.html](https://www.man7.org/linux/man-pages/man2/select.2.html) -> Waiting for libmndssd sockets to become ready to read
 * [https://marknelson.us/posts/2011/10/25/dns-service-discovery-on-windows.html](https://marknelson.us/posts/2011/10/25/dns-service-discovery-on-windows.html) -> notes on working with Apples libraries - which also made it into Android
 * [https://android.googlesource.com/platform/external/mdnsresponder/+/cb6190f6a568e960d5fe9a80def42ecfab13b528/mDNSShared/dns_sd.h](https://android.googlesource.com/platform/external/mdnsresponder/+/cb6190f6a568e960d5fe9a80def42ecfab13b528/mDNSShared/dns_sd.h) -> code of dns_sd.h
