@@ -25,5 +25,6 @@ Basically one has to do the following (according to the google documentaion on b
 * initilize some version of Android
 * run some form of `repo sync`
 * run `. ./build/envsetup.sh`
+* run `lunch` and select a proper architecture
 * `cd external/libmdnsresponder`
 * run `mm` to build the responder including its library and all dependencies. This takes a while...
